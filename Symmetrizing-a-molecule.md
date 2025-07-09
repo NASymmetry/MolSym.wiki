@@ -1,0 +1,1 @@
+To symmetrize a molecule, do these things.
